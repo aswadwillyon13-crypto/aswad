@@ -1,6 +1,6 @@
 ---
 title: Easy First Plants for Sunny and Shady Balconies
-description: Beginner-friendly herbs, greens and flowers grouped by sun hours, with the mistake that kills each one.
+description: Beginner-friendly herbs, greens and flowers grouped by sun hours, with a common mistake to avoid for each one.
 type: blog
 category: plants
 date: 2026-12-30
