@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "planters-pots", "name": "Planters & Pots",
+    "desc": "Containers that suit a small, rented space, and how to pick the right size.",
+    "subs": [
+      { "slug": "railing-planters", "name": "Railing planters", "desc": "Boxes that hang over or sit on a balcony rail." },
+      { "slug": "self-watering", "name": "Self-watering pots", "desc": "Pots with a water reservoir for hot days and short trips." },
+      { "slug": "grow-bags", "name": "Grow bags", "desc": "Light fabric containers that fold flat when you move." }
+    ]
+  },
+  {
+    "slug": "no-drill-setups", "name": "No-Drill Setups",
+    "desc": "Ways to use height and railings without touching the walls.",
+    "subs": [
+      { "slug": "vertical-stands", "name": "Vertical stands", "desc": "Freestanding shelves and towers for more plants in less floor space." },
+      { "slug": "trellises", "name": "Trellises", "desc": "Climbing support that stands in the pot, not on the wall." },
+      { "slug": "hanging-options", "name": "Hanging options", "desc": "Hooks, tension poles and brackets that need no screws." }
+    ]
+  },
+  {
+    "slug": "plants", "name": "Plants",
+    "desc": "What to grow, matched to the light your balcony really gets.",
+    "subs": [
+      { "slug": "herbs", "name": "Herbs", "desc": "Basil, mint, parsley and other kitchen plants." },
+      { "slug": "vegetables", "name": "Vegetables", "desc": "Leafy greens, tomatoes, peppers and more in containers." },
+      { "slug": "flowers", "name": "Flowers", "desc": "Colour for pots and railing boxes." },
+      { "slug": "shade-plants", "name": "Shade plants", "desc": "Plants for balconies with little direct sun." }
+    ]
+  },
+  {
+    "slug": "care-tools", "name": "Care & Tools",
+    "desc": "Watering, soil and the few tools a balcony needs.",
+    "subs": [
+      { "slug": "watering", "name": "Watering", "desc": "How often to water, and how to keep it off the neighbours." },
+      { "slug": "soil", "name": "Soil", "desc": "Potting mix, drainage and feeding." },
+      { "slug": "small-tools", "name": "Small tools", "desc": "Compact tools that earn their storage space." }
+    ]
+  },
+  {
+    "slug": "balcony-comfort", "name": "Balcony Comfort",
+    "desc": "Make the balcony a place you want to sit in, and can undo when you leave.",
+    "subs": [
+      { "slug": "privacy", "name": "Privacy", "desc": "Screens and tall plants that tie on or stand alone." },
+      { "slug": "lighting", "name": "Lighting", "desc": "Solar and battery lights with no wiring." },
+      { "slug": "flooring", "name": "Flooring", "desc": "Rugs and click-together tiles that lift off again." }
+    ]
+  }
+]
