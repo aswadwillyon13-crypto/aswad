@@ -1,0 +1,7 @@
+{
+  "container-pots": { "label": "Browse 5-gallon plant pots", "network": "amazon", "url": "" },
+  "saucers": { "label": "Browse plant saucers and trays", "network": "amazon", "url": "" },
+  "potting-mix": { "label": "Browse container potting mix", "network": "amazon", "url": "" },
+  "luggage-scale": { "label": "Browse hanging luggage scales", "network": "amazon", "url": "" },
+  "clickbank-guide": { "label": "See the gardening guide", "network": "clickbank", "url": "" }
+}
